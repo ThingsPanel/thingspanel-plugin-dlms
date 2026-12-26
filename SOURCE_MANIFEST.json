@@ -30,8 +30,8 @@
       "size": 3715
     },
     "THIRD_PARTY_NOTICES.md": {
-      "sha256": "5aa6f61e555d5652767db01d9a5afa2e42dec50d14e81d3c201ec442402dca7c",
-      "size": 2048
+      "sha256": "b2b996399eaf5fe73908471b65134ebff3acdd48c41e5ebc64e7afda86aa1ced",
+      "size": 2196
     },
     "driver.go": {
       "sha256": "daf25b26ab354fcb71fb0a6a1823ae27ee88732a0dd3a4bf06d2cd356939e892",
@@ -128,6 +128,10 @@
     "third_party/licenses/gitlab.com/circutor-library/gosem@v1.3.5/LICENSE": {
       "sha256": "2b2fb47388869493cec87e2ee1f0b26ed5bd589d4f2ceb67f271aca7a559b117",
       "size": 1149
+    },
+    "third_party/licenses/go-toolchain@go1.26.2/LICENSE": {
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
+      "size": 1453
     },
     "third_party/licenses/golang.org/x/net@v0.27.0/LICENSE": {
       "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",

@@ -15,4 +15,4 @@ MIT gosem is used only to encode plain AARQ and class/OBIS GET/GET-NEXT requests
 
 Sources: https://gitlab.com/circutor-library/gosem/-/tree/4d77d169a4e985a9520017a0a7fc4cac0149e0b2 ; https://github.com/nyotiemon/gosem . Original MIT copyright and permission text is unchanged in third_party/licenses/gitlab.com/circutor-library/gosem@v1.3.5/LICENSE .
 
-Standard-library code and the Go toolchain are covered by the Go distribution's license. The Dockerfile copies a CA trust bundle from its Go build base; actual base-image and certificate delivery composition must be checked when a future image is built. No container image has been built or distributed by this candidate task.
+Standard-library code and the Go toolchain are covered by the Go distribution's BSD-3-Clause license; the actual go1.26.2 toolchain LICENSE used for these local binaries is retained at third_party/licenses/go-toolchain@go1.26.2/LICENSE. The Dockerfile copies a CA trust bundle from its Go build base; actual base-image and certificate delivery composition must be checked when a future image is built. No container image has been built or distributed by this candidate task.
