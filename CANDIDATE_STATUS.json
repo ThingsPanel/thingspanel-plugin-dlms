@@ -1,7 +1,5 @@
 {
-  "status": "LOCAL_REVIEW_ONLY",
-  "publish_allowed": false,
-  "push_allowed": false,
+  "status": "SOURCE_CANDIDATE",
   "merged": false,
   "image_built": false,
   "platform_acceptance": false,
@@ -11,5 +9,10 @@
   "first_party_license": "Apache-2.0",
   "protocol_dependency": "gitlab.com/circutor-library/gosem@v1.3.5 MIT",
   "runtime": "pure Go TCP WRAPPER; no Python subprocess or bridge",
-  "prior_public_distributions": "not modified or cleared by this candidate"
+  "prior_public_distributions": "not modified or cleared by this candidate",
+  "source_publication_authorized": true,
+  "source_push_allowed": true,
+  "binary_or_image_release_allowed": false,
+  "production_deployment_allowed": false,
+  "source_repository": "https://github.com/ThingsPanel/thingspanel-plugin-dlms"
 }

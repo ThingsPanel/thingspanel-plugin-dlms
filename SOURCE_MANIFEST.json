@@ -1,5 +1,5 @@
 {
-  "description": "Review-only source distribution; no images or legacy test assets. Manifest excludes itself to avoid recursive hashing.",
+  "description": "Source candidate distribution; no images or legacy test assets. Manifest excludes itself to avoid recursive hashing.",
   "files": {
     ".dockerignore": {
       "sha256": "157255cee31e29a09a545b1ca8c730c3b42f745004abf3c7a716f50c7aad827f",
@@ -10,8 +10,8 @@
       "size": 43
     },
     "CANDIDATE_STATUS.json": {
-      "sha256": "205c1d638d704eb8d437483a54b3b5ce63abc9ed12c131d76725114fd4c98c4a",
-      "size": 538
+      "sha256": "4c503fa301305e06308a8fed0d368d56d7c4c4d16ceb186a6bc44328bcdec57f",
+      "size": 723
     },
     "Dockerfile": {
       "sha256": "b41a8fda8d445277bea027e812ce929b6f416a9af10970f8c03fc2ed6be23055",
@@ -26,12 +26,16 @@
       "size": 1050
     },
     "README.md": {
-      "sha256": "fba565e27675bd6837c889a1569d8084d2e6ad9bc3c6981fdf94d8467f66dad9",
-      "size": 3715
+      "sha256": "956253e99ac0fe01768af02b5ce12df6c3d7307e72c08eb523023ecfe6fc8ee8",
+      "size": 3786
     },
     "THIRD_PARTY_NOTICES.md": {
       "sha256": "b2b996399eaf5fe73908471b65134ebff3acdd48c41e5ebc64e7afda86aa1ced",
       "size": 2196
+    },
+    "VERIFICATION.md": {
+      "sha256": "d37e56a01ff4fbdf90e256669888735a65496d4a12a0948b0125e281a524a794",
+      "size": 2091
     },
     "driver.go": {
       "sha256": "daf25b26ab354fcb71fb0a6a1823ae27ee88732a0dd3a4bf06d2cd356939e892",

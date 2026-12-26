@@ -1,6 +1,6 @@
-# ThingsPanel DLMS/COSEM 原生只读插件（本地候选）
+# ThingsPanel DLMS/COSEM 原生只读插件
 
-自有代码采用 Apache-2.0；固定依赖 Circutor gosem v1.3.5 的 MIT 出站编码。Go 直接连接电表 TCP WRAPPER，不需要 Python、桥脚本或额外读表进程。此候选尚未合并、推送、发版或做正式平台/实机验收。
+自有代码采用 Apache-2.0；固定依赖 Circutor gosem v1.3.5 的 MIT 出站编码。Go 直接连接电表 TCP WRAPPER，不需要 Python、桥脚本或额外读表进程。本仓提供独立的源码候选，尚未发行正式二进制/镜像或完成正式平台、实机验收。验证范围见 [VERIFICATION.md](VERIFICATION.md)。
 
 ## 兼容范围
 
