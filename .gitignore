@@ -1,0 +1,4 @@
+/work/
+/dlms-connector
+*.test
+coverage.out

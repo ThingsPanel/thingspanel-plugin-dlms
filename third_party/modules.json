@@ -1,0 +1,38 @@
+[
+  {
+    "module": "gitlab.com/circutor-library/gosem",
+    "version": "v1.3.5",
+    "license": "MIT",
+    "license_dir": "third_party/licenses/gitlab.com/circutor-library/gosem@v1.3.5"
+  },
+  {
+    "module": "github.com/thingspanel/device-connector-sdk-go",
+    "version": "v1.1.0",
+    "license": "Apache-2.0 (owner authorization; local license attachment)",
+    "license_dir": "third_party/licenses/github.com/thingspanel/device-connector-sdk-go@v1.1.0"
+  },
+  {
+    "module": "github.com/eclipse/paho.mqtt.golang",
+    "version": "v1.5.0",
+    "license": "EDL-1.0 (option selected; both texts preserved)",
+    "license_dir": "third_party/licenses/github.com/eclipse/paho.mqtt.golang@v1.5.0"
+  },
+  {
+    "module": "github.com/gorilla/websocket",
+    "version": "v1.5.3",
+    "license": "BSD-2-Clause",
+    "license_dir": "third_party/licenses/github.com/gorilla/websocket@v1.5.3"
+  },
+  {
+    "module": "golang.org/x/net",
+    "version": "v0.27.0",
+    "license": "BSD-3-Clause",
+    "license_dir": "third_party/licenses/golang.org/x/net@v0.27.0"
+  },
+  {
+    "module": "golang.org/x/sync",
+    "version": "v0.7.0",
+    "license": "BSD-3-Clause",
+    "license_dir": "third_party/licenses/golang.org/x/sync@v0.7.0"
+  }
+]

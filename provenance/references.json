@@ -1,0 +1,20 @@
+{
+  "implementation": "New bounded read-only native receiver/state machine, with pinned MIT gosem outbound encoding APIs. No claim of blind legal clean-room development.",
+  "protocol_references": [
+    {
+      "url": "https://www.itu.int/wftp3/pub/t/fl/itu-t/x/x227/1995/ACSE-1.html",
+      "used_for": "Association/release field semantics; no standard document copied into repository"
+    },
+    {
+      "url": "https://gitlab.com/circutor-library/gosem/-/tree/4d77d169a4e985a9520017a0a7fc4cac0149e0b2",
+      "used_for": "MIT outbound dependency and plain DLMS/GET/AXDR interoperability reference; full required notices retained"
+    }
+  ],
+  "research_comparison_not_dependencies": [
+    "https://github.com/nyotiemon/gosem",
+    "https://github.com/cB-Sigma/dlms",
+    "https://github.com/u9n/dlms-cosem",
+    "https://github.com/epri-dev/DLMS-COSEM"
+  ],
+  "legacy_test_boundary": "Old client, bridge and independent meter are external test instruments only, not files/build/runtime dependencies of this repository or its Git history."
+}

@@ -1,0 +1,21 @@
+{
+  "description": "New root repository. Only listed authorized ThingsPanel source copied; native protocol engine newly implemented with MIT gosem outbound encoding. No ancestor Git objects or bridge/test simulator source imported.",
+  "source_head": "2f3e8d37ed0d7875689fecdaea505eee40e7238b",
+  "source_repository": "https://github.com/ThingsPanel/thingspanel-connector-kit",
+  "adapted_file": "driver.go: reuse schema/config/identity/result contract only; remove complete subprocess implementation and request structs.",
+  "original_source_sha256": {
+    "main.go": "1e41addf2ed93210468ead1bca2ecc21aa91193581ee07d2be24cc70ede9a677",
+    "runtime.go": "e11ea3528166607512d02dca7b53ea47f5852a0469f89003e928a35b218e69c9",
+    "reconcile.go": "6f81cb5fd89ace8c2fdccfd37ffd5c591853981fa26053f7ae0cc1db796a5843",
+    "forms.go": "63f38ed0f0707df30e27ba75f4386d54a28b6484763b0c8c22f11ec68cb38e21",
+    "runtime_test.go": "6a1ab32b2e4cc4929c15bd1944c16bac0fdedfda592e725e38632a7d86498299",
+    "go.sum": "f81b870d0892f8876d749c79e0253d209d79a4ba4bb64159f2fc50548de35ae2",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "adapted_files": [
+    "driver.go",
+    "go.mod",
+    "go.sum"
+  ],
+  "notes": "Original hashes identify imported source bytes before adaptation. Current release hashes are in SOURCE_MANIFEST.json; no upstream Git object/history imported."
+}

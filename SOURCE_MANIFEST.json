@@ -1,0 +1,633 @@
+{
+  "description": "Review-only source distribution; no images or legacy test assets. Manifest excludes itself to avoid recursive hashing.",
+  "files": {
+    ".dockerignore": {
+      "sha256": "157255cee31e29a09a545b1ca8c730c3b42f745004abf3c7a716f50c7aad827f",
+      "size": 28
+    },
+    ".gitignore": {
+      "sha256": "060b1d971e391cf16662c138bbad42b8f4dd6760d08fcc378876d81937731719",
+      "size": 43
+    },
+    "CANDIDATE_STATUS.json": {
+      "sha256": "205c1d638d704eb8d437483a54b3b5ce63abc9ed12c131d76725114fd4c98c4a",
+      "size": 538
+    },
+    "Dockerfile": {
+      "sha256": "b41a8fda8d445277bea027e812ce929b6f416a9af10970f8c03fc2ed6be23055",
+      "size": 397
+    },
+    "LICENSE": {
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "LICENSE_SCOPE.md": {
+      "sha256": "7f9c949f222d038d800ce2db3091234e6a9b830547fbb4f56339049936448cfd",
+      "size": 1050
+    },
+    "README.md": {
+      "sha256": "fba565e27675bd6837c889a1569d8084d2e6ad9bc3c6981fdf94d8467f66dad9",
+      "size": 3715
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "sha256": "5aa6f61e555d5652767db01d9a5afa2e42dec50d14e81d3c201ec442402dca7c",
+      "size": 2048
+    },
+    "driver.go": {
+      "sha256": "daf25b26ab354fcb71fb0a6a1823ae27ee88732a0dd3a4bf06d2cd356939e892",
+      "size": 6933
+    },
+    "examples/access-point.json": {
+      "sha256": "4ffd27a12196c4fa9154525faf8deaefc27728798a2e7a54ec5e2cbff8dd0321",
+      "size": 298
+    },
+    "examples/catalog-entry.example.json": {
+      "sha256": "e66c3cc6988d014f7e9f8576e2b469ec0d94c4a8fbe9c691649924461e113b03",
+      "size": 1014
+    },
+    "examples/device-connector.candidate.yaml": {
+      "sha256": "22cdedf9169148fc5b977afa0f65af516a2040afc246ce1070a37daea556f9de",
+      "size": 651
+    },
+    "forms.go": {
+      "sha256": "63f38ed0f0707df30e27ba75f4386d54a28b6484763b0c8c22f11ec68cb38e21",
+      "size": 1053
+    },
+    "go.mod": {
+      "sha256": "90669f119dfbc4d25edf3090fe75f6f47c9fe376116d942d6a227d133bba706e",
+      "size": 357
+    },
+    "go.sum": {
+      "sha256": "e5f2061d9da1c8e24c713574c6ba5fb73fe3ca713d25c623e632f6ac1fe62590",
+      "size": 1740
+    },
+    "main.go": {
+      "sha256": "1e41addf2ed93210468ead1bca2ecc21aa91193581ee07d2be24cc70ede9a677",
+      "size": 674
+    },
+    "native.go": {
+      "sha256": "325d4ede7caca394552ddec44f4c1c61c5712c280adc5297ab7cd30e91a8cbb7",
+      "size": 15544
+    },
+    "native_test.go": {
+      "sha256": "0f4a8edf61e3c8c51228544bd4824a476169a55675fc22d6fc08394b5eb9a7a4",
+      "size": 16953
+    },
+    "provenance/first-party.json": {
+      "sha256": "b00167bbb52808ee308e49068ca33e8408d833191c20c945be9ae1f7d2a39db6",
+      "size": 1399
+    },
+    "provenance/references.json": {
+      "sha256": "16bc87e5cfac955bf4eb511f3e239eae3f87cfd98fa9299c15d0b03fea116173",
+      "size": 1044
+    },
+    "reconcile.go": {
+      "sha256": "6f81cb5fd89ace8c2fdccfd37ffd5c591853981fa26053f7ae0cc1db796a5843",
+      "size": 3313
+    },
+    "runtime.go": {
+      "sha256": "e11ea3528166607512d02dca7b53ea47f5852a0469f89003e928a35b218e69c9",
+      "size": 7894
+    },
+    "runtime_test.go": {
+      "sha256": "6a1ab32b2e4cc4929c15bd1944c16bac0fdedfda592e725e38632a7d86498299",
+      "size": 1445
+    },
+    "scripts/check-source.py": {
+      "sha256": "6a3128408f1f816e7240d89730204dbe69582ffb56dd5f2caf15d1f1d3c0d655",
+      "size": 3053
+    },
+    "third_party/licenses/github.com/eclipse/paho.mqtt.golang@v1.5.0/LICENSE": {
+      "sha256": "e2bcf9854f46a58b6e6f014d64e102a6b4e35a87d117094903e66fb68454a3fd",
+      "size": 14849
+    },
+    "third_party/licenses/github.com/eclipse/paho.mqtt.golang@v1.5.0/NOTICE.md": {
+      "sha256": "91b47f681f03af6b4b6ab9cdce0fc773e522693eca729ed9a56c6178dc1e6323",
+      "size": 2492
+    },
+    "third_party/licenses/github.com/eclipse/paho.mqtt.golang@v1.5.0/edl-v10": {
+      "sha256": "83bbba033dc985487e321b6dfde111772affb73460be48726299fed3da684b1c",
+      "size": 1564
+    },
+    "third_party/licenses/github.com/eclipse/paho.mqtt.golang@v1.5.0/epl-v20": {
+      "sha256": "209fe24bf55677bbf81c2b0481c1403201fab57b3b4c609971eba4ec8162b99c",
+      "size": 14196
+    },
+    "third_party/licenses/github.com/gorilla/websocket@v1.5.3/LICENSE": {
+      "sha256": "2be1b548b0387ca8948e1bb9434e709126904d15f622cc2d0d8e7f186e4d122d",
+      "size": 1312
+    },
+    "third_party/licenses/github.com/thingspanel/device-connector-sdk-go@v1.1.0/AUTHORIZATION.md": {
+      "sha256": "23c71cccaf1b95d122d029140df5a7a07c4158c7269ad3a9817f2522cd691cd4",
+      "size": 450
+    },
+    "third_party/licenses/github.com/thingspanel/device-connector-sdk-go@v1.1.0/LICENSE": {
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "third_party/licenses/gitlab.com/circutor-library/gosem@v1.3.5/LICENSE": {
+      "sha256": "2b2fb47388869493cec87e2ee1f0b26ed5bd589d4f2ceb67f271aca7a559b117",
+      "size": 1149
+    },
+    "third_party/licenses/golang.org/x/net@v0.27.0/LICENSE": {
+      "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+      "size": 1479
+    },
+    "third_party/licenses/golang.org/x/net@v0.27.0/PATENTS": {
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
+      "size": 1303
+    },
+    "third_party/licenses/golang.org/x/sync@v0.7.0/LICENSE": {
+      "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+      "size": 1479
+    },
+    "third_party/licenses/golang.org/x/sync@v0.7.0/PATENTS": {
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
+      "size": 1303
+    },
+    "third_party/modules.json": {
+      "sha256": "76afcabc8273be8b36c70d58b3b88b442feaacd16954c02cb309f4fbb941f057",
+      "size": 1225
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/.gitignore": {
+      "sha256": "b0f5a0538d4a11e660e63241f772351e54a8744c502218e5e117d8c6978320df",
+      "size": 430
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/CODE_OF_CONDUCT.md": {
+      "sha256": "10ce56b719c83b2f54667897fe59dda356689192db37f508a757f58f86927e94",
+      "size": 9804
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/CONTRIBUTING.md": {
+      "sha256": "600a6e9d44ae8f5060572252a13db08a254c1633860dfa718c1ee577625816fe",
+      "size": 2208
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/LICENSE": {
+      "sha256": "e2bcf9854f46a58b6e6f014d64e102a6b4e35a87d117094903e66fb68454a3fd",
+      "size": 14849
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/NOTICE.md": {
+      "sha256": "91b47f681f03af6b4b6ab9cdce0fc773e522693eca729ed9a56c6178dc1e6323",
+      "size": 2492
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/README.md": {
+      "sha256": "5d06707c6d37d12da109efa53a583aa00def402a2e508a898efd42c2391b7ffb",
+      "size": 10300
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/SECURITY.md": {
+      "sha256": "82b0dbfa64779f4bc8ce6adfa2e6e90085a7cc3e1749ea833373be5de889babc",
+      "size": 350
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/backoff.go": {
+      "sha256": "ac9ac6a2a5d0821a092bced2cad2ff43edfb39ad7bbaabb8ee00314c5923c7a3",
+      "size": 3238
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/client.go": {
+      "sha256": "a70734765afb30ffecc91f9a1eb232aac7fb3273dcdbd7794557717a22265e2b",
+      "size": 47936
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/components.go": {
+      "sha256": "43e840b2dfe62ad203f3567a79f83d096bd1c29b57e5599345c1c1cda114ce02",
+      "size": 977
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/edl-v10": {
+      "sha256": "83bbba033dc985487e321b6dfde111772affb73460be48726299fed3da684b1c",
+      "size": 1564
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/epl-v20": {
+      "sha256": "209fe24bf55677bbf81c2b0481c1403201fab57b3b4c609971eba4ec8162b99c",
+      "size": 14196
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/filestore.go": {
+      "sha256": "feab33356797f8995803e6c37d85564cc419fdeedb9752b61d3dd9ac72e5b040",
+      "size": 6611
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/memstore.go": {
+      "sha256": "0b6883e8c01eb5fef27ba03b4ac16a9cab1ae12e974beadd6ac3a0e6d33fd8c3",
+      "size": 3816
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/memstore_ordered.go": {
+      "sha256": "655d340acbbf073b9d99e872421efaa41a6d71c8264d00b1e20899bc98c68f61",
+      "size": 4715
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/message.go": {
+      "sha256": "411275e8add658150946ff907770fe8d005db2140e5d3b0ccbbd7b07369b737c",
+      "size": 2765
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/messageids.go": {
+      "sha256": "65fecc784dcfadfb66d2766b2898d8eda4d0cfb89b463b0ef36553b1ac299581",
+      "size": 5376
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/net.go": {
+      "sha256": "56c2db90be2f8ab5aad3ef40f5dc36a6693d6481882954892487017458c8131c",
+      "size": 17890
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/netconn.go": {
+      "sha256": "ba3e757707c92e64f8a8f0de9248ee94b2736b730879f2aab6b17162cc81e113",
+      "size": 2944
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/oops.go": {
+      "sha256": "69f04c8fa82929aa44e66e0fab8e656cb3dfd26640751d3df255dea5c8ae9d93",
+      "size": 632
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/options.go": {
+      "sha256": "9ef32fafb9d8231fe404bcbdc8936cef9af85842ddd5eb0dcd6d323deef31378",
+      "size": 18253
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/options_reader.go": {
+      "sha256": "a5721c39f2687d02148730b8f4feb585665c1912fa45664e38d6ed3aac9c6133",
+      "size": 4374
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/connack.go": {
+      "sha256": "36addbd5bb763552353c0505df86f0cddca4cbdcdb644adedfb4d230e00a369b",
+      "size": 1687
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/connect.go": {
+      "sha256": "cde50304d6eaa12a4d0221334c14363aef52088d3caf2e7b64b879b28cd9d8bf",
+      "size": 4623
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/disconnect.go": {
+      "sha256": "04b6c80b353fdc5fe728323554fe06eaa512ebf035b3f579e26ff4c213aeaa37",
+      "size": 1254
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/packets.go": {
+      "sha256": "2607120a2f45b01f072f39b4d99b2fdd2c5f78c2d937cd0859e0f40ee470ed0b",
+      "size": 10372
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/pingreq.go": {
+      "sha256": "d61e6ee55957de136a857397a3c696ad161d93455d0ff9247eb38174b49a2ffc",
+      "size": 1239
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/pingresp.go": {
+      "sha256": "40dddd2761dcc028098610b8f02e74d4b6a55ee779668e0149dfeb49e2f21d82",
+      "size": 1246
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/puback.go": {
+      "sha256": "b11a87f5080918c8ce9d3ee9ee452046b212b57e83fb4a817955f876a764ec75",
+      "size": 1456
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/pubcomp.go": {
+      "sha256": "4561542c5f34de39fb78d6c98ec3e7a3d9c57f154a63b60407925c66a1c8cbbd",
+      "size": 1463
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/publish.go": {
+      "sha256": "9e4f4d3d6092b260ef712aeb55b4629d5d72ab6545e51d5069d8fe98e2066bf6",
+      "size": 2532
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/pubrec.go": {
+      "sha256": "e50fbb7b29700b8856d2b04435ca84339198ca34ddb3b99d1c8cb86dbfe82008",
+      "size": 1456
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/pubrel.go": {
+      "sha256": "4d1090764ce918aad6f65c59a0c81eece202ac09e24d6a574dfb7359db139995",
+      "size": 1456
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/suback.go": {
+      "sha256": "132b674500af2da36ad6129c9bf9514ecd485360b4dc29a1dce3b8d4c89d3945",
+      "size": 1731
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/subscribe.go": {
+      "sha256": "e9e210b0d90610b49f50188c3734f5d0045cd80cbe271629a1501b521d39163b",
+      "size": 2100
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/unsuback.go": {
+      "sha256": "34177a9649760fee35f73a1dbd8f250e3d1dc3c8b7b57f4ad75d5f7247ce351b",
+      "size": 1465
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/packets/unsubscribe.go": {
+      "sha256": "e0e131961f97c566d62bcdc1bdde6162d0f0549105c7785f5152581efe65ae03",
+      "size": 1801
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/ping.go": {
+      "sha256": "5d1d880f0da166a3e73abfe4b9e1eb8c6eac38fb860dd31b69625562859b7a38",
+      "size": 2523
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/router.go": {
+      "sha256": "9e2204c276ac796693df24acfcda2369f896424dec33403edabfeb431f9043c4",
+      "size": 7640
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/status.go": {
+      "sha256": "eb4b7a432398dab3eb7ac8cd2ccc0b999985c5ae60377ba2d527ad83262c59bb",
+      "size": 12806
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/store.go": {
+      "sha256": "f1e30ddea320cb72ef33760a094d49d57e7791d3458a806594523daf8be256d8",
+      "size": 3927
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/token.go": {
+      "sha256": "d7d342ff03dca0d1e3320ae121c390a2ecea19a4401b109fac863e7607404776",
+      "size": 6117
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/topic.go": {
+      "sha256": "5012cb9d528f2b9f6de2a5ea0d499c21adb4c0083da11ed6cf67465bec9b652d",
+      "size": 2851
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/trace.go": {
+      "sha256": "ebf136c6cf29a4de6009ae5bf44c591ff85fa3d19ab09a9fd90ebffef716e00e",
+      "size": 1360
+    },
+    "vendor/github.com/eclipse/paho.mqtt.golang/websocket.go": {
+      "sha256": "2e0ed041850973ee301ae25a73cf7c9f2e6fa3d17b02d10a4e01937bd0426856",
+      "size": 3160
+    },
+    "vendor/github.com/gorilla/websocket/.gitignore": {
+      "sha256": "f62e0890c991c82fb90f2b47bb92fa2498004d2a1c835aa57a3525b41810ab89",
+      "size": 266
+    },
+    "vendor/github.com/gorilla/websocket/AUTHORS": {
+      "sha256": "fdebefabdd93d9701887ac1fa4df716322f71651000442cfd947325648a06675",
+      "size": 234
+    },
+    "vendor/github.com/gorilla/websocket/LICENSE": {
+      "sha256": "2be1b548b0387ca8948e1bb9434e709126904d15f622cc2d0d8e7f186e4d122d",
+      "size": 1312
+    },
+    "vendor/github.com/gorilla/websocket/README.md": {
+      "sha256": "39378602fe8b59e9321fbe09d00e9bd79426889b519b63c5d959755c514cbb3a",
+      "size": 1377
+    },
+    "vendor/github.com/gorilla/websocket/client.go": {
+      "sha256": "9631cec72f7f15cc0aca1507ea97f4d8a5fb392426b964b43c11af2dd353e66c",
+      "size": 13021
+    },
+    "vendor/github.com/gorilla/websocket/compression.go": {
+      "sha256": "da9552ba7160a2e271fc6731a9f35ff9d8a606508bad3152a7cef48353b0e6ca",
+      "size": 3192
+    },
+    "vendor/github.com/gorilla/websocket/conn.go": {
+      "sha256": "43e43e797f891846fcf6cdb92de318ccc38f5b346a24d58f7076bd4fecc6341b",
+      "size": 32978
+    },
+    "vendor/github.com/gorilla/websocket/doc.go": {
+      "sha256": "44394398f44c944db92c67689ecb0e2ebbf064e312b3be833878b9838d3859f8",
+      "size": 9585
+    },
+    "vendor/github.com/gorilla/websocket/join.go": {
+      "sha256": "478a075f66cc85d65fbd33a899d78cdb85417cd39dd40b637f3356d41b54bcf8",
+      "size": 913
+    },
+    "vendor/github.com/gorilla/websocket/json.go": {
+      "sha256": "07db3e16c3e9377428efad014fa7040d6322024c395c22be544022922f258863",
+      "size": 1521
+    },
+    "vendor/github.com/gorilla/websocket/mask.go": {
+      "sha256": "964df1f35553a0893ae496fc41da0020583af35c3a3d21c6d94f6bc3f17bcc5c",
+      "size": 1176
+    },
+    "vendor/github.com/gorilla/websocket/mask_safe.go": {
+      "sha256": "7cc67544eee2b25ea32a1d685d7dc154a8ac24fa293b4aec193b5c532f39bc57",
+      "size": 360
+    },
+    "vendor/github.com/gorilla/websocket/prepared.go": {
+      "sha256": "c7409038c8ec669b344dfb765adde184f30194cced3bed9a40fb18b00242377e",
+      "size": 2969
+    },
+    "vendor/github.com/gorilla/websocket/proxy.go": {
+      "sha256": "1de1143bcf6d841321cfa455fbf374458f57d5da6ff3e8485f3d40bce92875e8",
+      "size": 1960
+    },
+    "vendor/github.com/gorilla/websocket/server.go": {
+      "sha256": "fe9dba44a7e83daf4d7006db804ce08cfff5dc8e1ae1a19236e8614a36a0675a",
+      "size": 12134
+    },
+    "vendor/github.com/gorilla/websocket/tls_handshake.go": {
+      "sha256": "844bc0b9adec92ccbf6684ee0dbdf0396add98b86bec331ca80b57555c3e7ffd",
+      "size": 375
+    },
+    "vendor/github.com/gorilla/websocket/tls_handshake_116.go": {
+      "sha256": "95ec0e677b6a1ed3d3b2d72d10f8e17078e83232324710a2fca7d533659cd3ef",
+      "size": 367
+    },
+    "vendor/github.com/gorilla/websocket/util.go": {
+      "sha256": "cc5a71996d2309dc4889b9b8c31b555e46a883b3d219870260f833ae223f64d2",
+      "size": 5894
+    },
+    "vendor/github.com/gorilla/websocket/x_net_proxy.go": {
+      "sha256": "1d8dde1dcb3aacce8f71d134063b16cbd6c9664bbf0dcafe0e97577b8743cc13",
+      "size": 12907
+    },
+    "vendor/github.com/thingspanel/device-connector-sdk-go/.gitignore": {
+      "sha256": "c29ccceffd45e305d8e59e5697320660755e35f763256f663001cbcc1adab1b6",
+      "size": 37
+    },
+    "vendor/github.com/thingspanel/device-connector-sdk-go/LICENSE": {
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    "vendor/github.com/thingspanel/device-connector-sdk-go/README.md": {
+      "sha256": "cb82a6c935e798ce4c195c472b11260decc07ebebe0680840d3754dd3ebe2121",
+      "size": 8497
+    },
+    "vendor/github.com/thingspanel/device-connector-sdk-go/connectorsdk.go": {
+      "sha256": "2a1aae0a626733fa6da76442aa0c743e32c33d8e9e6b514450016530738b41ec",
+      "size": 18632
+    },
+    "vendor/github.com/thingspanel/device-connector-sdk-go/env.go": {
+      "sha256": "d056d21b6fd2b02ba7f6722ec7dabce2324623c9630d3dce2cbb5860f0fcd4c1",
+      "size": 2018
+    },
+    "vendor/github.com/thingspanel/device-connector-sdk-go/platform.go": {
+      "sha256": "bb6ae0cc340de76b43400d5bcfd7371f5488413ef460e9acd7bbd8b7f1370703",
+      "size": 6025
+    },
+    "vendor/github.com/thingspanel/device-connector-sdk-go/types.go": {
+      "sha256": "c23cc7cc0d8905dccc7f41eef634d9f43584d447f721a38794c3c32a21192bec",
+      "size": 6160
+    },
+    "vendor/gitlab.com/circutor-library/gosem/LICENSE": {
+      "sha256": "2b2fb47388869493cec87e2ee1f0b26ed5bd589d4f2ceb67f271aca7a559b117",
+      "size": 1149
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/axdr/asnDecode.go": {
+      "sha256": "b2588448704ad53a67e526587135704b0161af7ca0114c81c211db9e032615f1",
+      "size": 2884
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/axdr/asnEncode.go": {
+      "sha256": "43547c2d30a6f7d5f172a01d0c1119ae391b452583c27f4d929291d9af8db9f4",
+      "size": 7402
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/axdr/axdr.go": {
+      "sha256": "5597d4c7889624fe02062da558f47d80bc6106e700741ec576ce79387ccefd49",
+      "size": 10023
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/axdr/decoder.go": {
+      "sha256": "5eeedaec4a80fa8704cc3013ebffc80a700b356a6d5b60872e5206fd0cd0c793",
+      "size": 18067
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/axdr/encoder.go": {
+      "sha256": "8acba8ca79746d99c5dd70ad2e106da9e1e35df51b1115d0c50633b8473debb5",
+      "size": 9661
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/axdr/marshal.go": {
+      "sha256": "21c80e5efc90937f2922f183a453aafdc95f7878457d82e99afd417796f9c393",
+      "size": 2115
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/axdr/unmarshal.go": {
+      "sha256": "2d26059bea81118ad415ca5aa413c78ede81a8488b02bf1bcdb40a982bd3a4bb",
+      "size": 3670
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/aare.go": {
+      "sha256": "4621ce1de9a2949a3d5451e95d0e8c7eaf750a522216183929f3928056597795",
+      "size": 6370
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/aarq.go": {
+      "sha256": "8ed5413545efa674c9647e8d076ffe0c7fc60a1a2ca551064f0afad29ae140c4",
+      "size": 6927
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/accessActionResult.go": {
+      "sha256": "a66ddfab87afc1567549784d9b75ffcea82e66bfa37bb6f487f57e9f95b2258d",
+      "size": 5352
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/actionRequest.go": {
+      "sha256": "de59602956e10d4e3b8dc10f8884b386911d4ce65b58692d7e112a944da482b8",
+      "size": 11786
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/actionResponse.go": {
+      "sha256": "83d18b1de767989c41a414776a5f7e3cbf4a835b53f07263efd2bc7b1f65eb0f",
+      "size": 6468
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/attributeDescriptor.go": {
+      "sha256": "826cc7cb1070a32c74def536f3f2fc14965a3758e1cfe1d05759569f8dcbe918",
+      "size": 1260
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/attributeDescriptorWithSelection.go": {
+      "sha256": "86d8c998bc842a8b0e77f5dd2dd704a643f300176d14627af01804bb49d87f4e",
+      "size": 2003
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/cipher.go": {
+      "sha256": "275b2ba79d5fa4be2e5e0b8bde58ae4cfca8b4de44f3011d30f0a49ea98d5384",
+      "size": 2899
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/client.go": {
+      "sha256": "211a51cf7c38341721e9343f3cc6f0cc6f2aff4852cb6bf3f11fefe40c90d32a",
+      "size": 1566
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/confirmedServiceError.go": {
+      "sha256": "07b193fe52a0aabf8ec8c58edf89c109468bded9f87e571893a079d2a787a9b9",
+      "size": 3014
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/cosemPdu.go": {
+      "sha256": "2993de1105c63ed8aff7727aad8927d585245fb7d1b2a8649c75f3bd07511ca7",
+      "size": 4402
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/dataNotification.go": {
+      "sha256": "90122be942eaaae9ef05edebd9d3874badfb40de4b98cd84d3b0826d0e45d108",
+      "size": 1840
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/errors.go": {
+      "sha256": "3d674e4da5b96b9282ed21ad0075d5ec2c4e380c71685425ad7fee685494b0a9",
+      "size": 702
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/eventNotificationRequest.go": {
+      "sha256": "e056f13ba1c5c902d9edbca715a39526db047e545acf1812bbbe9cec6f70ce19",
+      "size": 1841
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/exceptionResponse.go": {
+      "sha256": "3bf3f5158628a4c5da61b24af5bdf314938e4f373af9491ee6e7b8b384370010",
+      "size": 1776
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/getDataResult.go": {
+      "sha256": "e57869473ddf69dae4964b2134de64701b79760e5158641bfe71114c3c84c492",
+      "size": 7223
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/getRequest.go": {
+      "sha256": "4db5b5761d52c92578ed49b3a8dee833d2cf019fd0eeb1f58eb2f737d181bc5d",
+      "size": 5794
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/getResponse.go": {
+      "sha256": "092c69c001a7c6d8a8e41bce960e9ba9047f682bacce0ebb857d732b47fae368",
+      "size": 5065
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/initiateResponse.go": {
+      "sha256": "b686589cc1b50cde026b3ed148b6fc080d6a86c4e985449cbce27097f4e89b30",
+      "size": 2245
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/methodDescriptor.go": {
+      "sha256": "63bc98c7811266aac338b83ca81ef319ce083c20afdbef2c7489b60390da86f0",
+      "size": 1221
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/obis.go": {
+      "sha256": "b97d69bd70d3aed59957a78aca265bb51170bf3ccdbd98e6b1c76af85537dcb7",
+      "size": 1341
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/rlre.go": {
+      "sha256": "da693b598f42cb8b89ac154126a4b13ff2a45f904dc0fdb802a9a12662ad3001",
+      "size": 1197
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/rlrq.go": {
+      "sha256": "86e32870435ff1376595cfb334e06ea175cecf666ea9c56181f018f77f51fbed",
+      "size": 841
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/selectiveAccessDescriptor.go": {
+      "sha256": "b3a1dcbf3d383d1e6ae0bc68cc6608a8743167070264f27d498b5d81ff5c1562",
+      "size": 2961
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/setRequest.go": {
+      "sha256": "20d52f6cd02f6d88b71698d4d5bc5abb8af244459243b6aab32feabe4c52ecf4",
+      "size": 11354
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/setResponse.go": {
+      "sha256": "b2d0f4777cf44c82c9c20df46ceacfe9c1e2b03f3ade9d854eefb8bdd027d322",
+      "size": 8620
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/settings.go": {
+      "sha256": "647e5424d00e1ca94d7176b6e31bd846cf4b49763bd278a44585b260d68faaea",
+      "size": 4376
+    },
+    "vendor/gitlab.com/circutor-library/gosem/pkg/dlms/transport.go": {
+      "sha256": "072ad5edf34d2f39ea1ac69cf41643c5ea2598e3175c0ea38b46063502c87748",
+      "size": 597
+    },
+    "vendor/golang.org/x/net/LICENSE": {
+      "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+      "size": 1479
+    },
+    "vendor/golang.org/x/net/PATENTS": {
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
+      "size": 1303
+    },
+    "vendor/golang.org/x/net/internal/socks/client.go": {
+      "sha256": "5fa528d71ce4baad24458b91f4052a90ab17d4dc7f788b01d2abd3309adc6575",
+      "size": 3830
+    },
+    "vendor/golang.org/x/net/internal/socks/socks.go": {
+      "sha256": "42cbb6ca20bc34b25f4e1a5ed04453ea6ca7f671afa349734b237bf48c1e4f20",
+      "size": 9208
+    },
+    "vendor/golang.org/x/net/proxy/dial.go": {
+      "sha256": "368f80447d4f14041feb1bfa5494bfbaf99bc6892f20c3d3b3ac048809be759d",
+      "size": 1669
+    },
+    "vendor/golang.org/x/net/proxy/direct.go": {
+      "sha256": "8113dae4885fca6c6c1780bfbe4adb21657db8832873bfb4decee809a5176654",
+      "size": 832
+    },
+    "vendor/golang.org/x/net/proxy/per_host.go": {
+      "sha256": "71d66f816a1604b0c61e8d4b3522bb63d28b9f74000880dd0065e760f7d30cd3",
+      "size": 4113
+    },
+    "vendor/golang.org/x/net/proxy/proxy.go": {
+      "sha256": "4d99c5fbc645f4cbcd70e414e66499f9287c82539d4202fc3177675a0ad9a5e5",
+      "size": 3680
+    },
+    "vendor/golang.org/x/net/proxy/socks5.go": {
+      "sha256": "0f7d58c78ba63a7e43470fa31a2779f56a98fcbf0a432b1b66ab17e5486b20b0",
+      "size": 1174
+    },
+    "vendor/golang.org/x/sync/LICENSE": {
+      "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+      "size": 1479
+    },
+    "vendor/golang.org/x/sync/PATENTS": {
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
+      "size": 1303
+    },
+    "vendor/golang.org/x/sync/semaphore/semaphore.go": {
+      "sha256": "c36737088c3a0f8404a813ebd113b472ac819090b241d57f121fe9b40ec2e2af",
+      "size": 4358
+    },
+    "vendor/modules.txt": {
+      "sha256": "1b6911ce3a84ded596cf1238b0781e5969543dac1e5e8b796a3715c593d4d9f5",
+      "size": 687
+    }
+  }
+}
