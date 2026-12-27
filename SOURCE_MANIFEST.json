@@ -10,8 +10,8 @@
       "size": 43
     },
     "CANDIDATE_STATUS.json": {
-      "sha256": "4c503fa301305e06308a8fed0d368d56d7c4c4d16ceb186a6bc44328bcdec57f",
-      "size": 723
+      "sha256": "3d92adcaf126a88d9e3830eb6f7169e1465888a660283aded7564055687a350e",
+      "size": 809
     },
     "Dockerfile": {
       "sha256": "b41a8fda8d445277bea027e812ce929b6f416a9af10970f8c03fc2ed6be23055",
@@ -26,32 +26,32 @@
       "size": 1050
     },
     "README.md": {
-      "sha256": "956253e99ac0fe01768af02b5ce12df6c3d7307e72c08eb523023ecfe6fc8ee8",
-      "size": 3786
+      "sha256": "853dc11463c9c28ff3b676b941775a620f32efa5506d6612ad6c8f52f5fb76bf",
+      "size": 4103
     },
     "THIRD_PARTY_NOTICES.md": {
       "sha256": "b2b996399eaf5fe73908471b65134ebff3acdd48c41e5ebc64e7afda86aa1ced",
       "size": 2196
     },
     "VERIFICATION.md": {
-      "sha256": "d37e56a01ff4fbdf90e256669888735a65496d4a12a0948b0125e281a524a794",
-      "size": 2091
+      "sha256": "6214afb3498e390f73f1aa5a623b8f9afca9ca0314606387db5e1986e6ee6da2",
+      "size": 2863
     },
     "driver.go": {
-      "sha256": "daf25b26ab354fcb71fb0a6a1823ae27ee88732a0dd3a4bf06d2cd356939e892",
-      "size": 6933
+      "sha256": "6bec97285ea0cb23f7f05ec06b7b364077a3881d28796806d82982e8b2e4a972",
+      "size": 7380
     },
     "examples/access-point.json": {
-      "sha256": "4ffd27a12196c4fa9154525faf8deaefc27728798a2e7a54ec5e2cbff8dd0321",
-      "size": 298
+      "sha256": "1d353c7dbaf8d52aaf74f68d697f4b13bfc45e4a07d6712827768a6c23a89fa7",
+      "size": 348
     },
     "examples/catalog-entry.example.json": {
-      "sha256": "e66c3cc6988d014f7e9f8576e2b469ec0d94c4a8fbe9c691649924461e113b03",
-      "size": 1014
+      "sha256": "8450388514a6ad1e9576215e867e36e4cee078fe95331216c6c82c84ef74c4f8",
+      "size": 1033
     },
     "examples/device-connector.candidate.yaml": {
-      "sha256": "22cdedf9169148fc5b977afa0f65af516a2040afc246ce1070a37daea556f9de",
-      "size": 651
+      "sha256": "8d8a03dd3ec43591291e05a661f901a17102069480a108d21b2c61248f5b6688",
+      "size": 656
     },
     "forms.go": {
       "sha256": "63f38ed0f0707df30e27ba75f4386d54a28b6484763b0c8c22f11ec68cb38e21",
@@ -65,25 +65,33 @@
       "sha256": "e5f2061d9da1c8e24c713574c6ba5fb73fe3ca713d25c623e632f6ac1fe62590",
       "size": 1740
     },
+    "hdlc.go": {
+      "sha256": "5c72f914597e921fbbcf5355319f2953b2b048ce37084b467f45290e88577bb6",
+      "size": 4607
+    },
+    "hdlc_test.go": {
+      "sha256": "e7fa05bb947a3af63138661fb2863300fc9c7be1e6718acf313317f5b4755b87",
+      "size": 3086
+    },
     "main.go": {
       "sha256": "1e41addf2ed93210468ead1bca2ecc21aa91193581ee07d2be24cc70ede9a677",
       "size": 674
     },
     "native.go": {
-      "sha256": "325d4ede7caca394552ddec44f4c1c61c5712c280adc5297ab7cd30e91a8cbb7",
-      "size": 15544
+      "sha256": "b0e031d18fe9f1b02ee844ea95f67895365207668d62ccd72c5e29a4ce99f545",
+      "size": 16123
     },
     "native_test.go": {
       "sha256": "0f4a8edf61e3c8c51228544bd4824a476169a55675fc22d6fc08394b5eb9a7a4",
       "size": 16953
     },
     "provenance/first-party.json": {
-      "sha256": "b00167bbb52808ee308e49068ca33e8408d833191c20c945be9ae1f7d2a39db6",
-      "size": 1399
+      "sha256": "fe76c48461bbce4005a3d3171b71b1e80eb801c0b62f5a1e753d2f8b4617138d",
+      "size": 1685
     },
     "provenance/references.json": {
-      "sha256": "16bc87e5cfac955bf4eb511f3e239eae3f87cfd98fa9299c15d0b03fea116173",
-      "size": 1044
+      "sha256": "9f6e6498ec1db28e04c58d43963d2300961848c8a412634c17d7a1e071d48f43",
+      "size": 1305
     },
     "reconcile.go": {
       "sha256": "6f81cb5fd89ace8c2fdccfd37ffd5c591853981fa26053f7ae0cc1db796a5843",

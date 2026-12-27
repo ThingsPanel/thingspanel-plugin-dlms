@@ -17,5 +17,17 @@
     "go.mod",
     "go.sum"
   ],
-  "notes": "Original hashes identify imported source bytes before adaptation. Current release hashes are in SOURCE_MANIFEST.json; no upstream Git object/history imported."
+  "notes": "Original hashes identify imported source bytes before adaptation. Current release hashes are in SOURCE_MANIFEST.json; no upstream Git object/history imported.",
+  "hdlc_upgrade": {
+    "base": "eb2e641c3e4c0335421e9398bc467c5f8f7a1e21",
+    "new_files": [
+      "hdlc.go",
+      "hdlc_test.go"
+    ],
+    "adapted_files": [
+      "driver.go",
+      "native.go"
+    ],
+    "license": "Apache-2.0; original code, external fixture not included"
+  }
 }

@@ -8,11 +8,12 @@
   "module": "github.com/ThingsPanel/thingspanel-plugin-dlms",
   "first_party_license": "Apache-2.0",
   "protocol_dependency": "gitlab.com/circutor-library/gosem@v1.3.5 MIT",
-  "runtime": "pure Go TCP WRAPPER; no Python subprocess or bridge",
+  "runtime": "pure Go TCP WRAPPER / bounded HDLC-over-TCP; no Python subprocess or bridge",
   "prior_public_distributions": "not modified or cleared by this candidate",
   "source_publication_authorized": true,
   "source_push_allowed": true,
   "binary_or_image_release_allowed": false,
   "production_deployment_allowed": false,
-  "source_repository": "https://github.com/ThingsPanel/thingspanel-plugin-dlms"
+  "source_repository": "https://github.com/ThingsPanel/thingspanel-plugin-dlms",
+  "upgrade_base": "eb2e641c3e4c0335421e9398bc467c5f8f7a1e21"
 }

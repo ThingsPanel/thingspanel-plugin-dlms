@@ -8,6 +8,10 @@
     {
       "url": "https://gitlab.com/circutor-library/gosem/-/tree/4d77d169a4e985a9520017a0a7fc4cac0149e0b2",
       "used_for": "MIT outbound dependency and plain DLMS/GET/AXDR interoperability reference; full required notices retained"
+    },
+    {
+      "url": "https://pozyton.com.pl/wp-content/uploads/2025/10/protokol-sle-25v1_01-01_07_2025_v5-klient.pdf#page=9",
+      "used_for": "Public manufacturer description of SNRM/UA and HDLC framing/address negotiation; no standard document copied"
     }
   ],
   "research_comparison_not_dependencies": [
