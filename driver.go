@@ -20,6 +20,7 @@ type obisPoint struct {
 }
 
 type dlmsConfig struct {
+	Transport      string      `json:"transport"`
 	Host           string      `json:"host"`
 	Port           int         `json:"port"`
 	ClientAddress  int         `json:"client_address"`
@@ -36,10 +37,11 @@ var envKey = regexp.MustCompile(`^DLMS_[A-Z0-9_]+_PASSWORD$`)
 
 func Schema() map[string]any {
 	return map[string]any{
-		"type": "object", "title": "DLMS/COSEM TCP WRAPPER（LN，只读）",
+		"type": "object", "title": "DLMS/COSEM TCP WRAPPER / HDLC TCP（LN，只读）",
 		"required": []string{"host", "points"},
 		"properties": map[string]any{
-			"host":           map[string]any{"type": "string", "title": "电表或透明 TCP WRAPPER 网关地址"},
+			"transport":      map[string]any{"type": "string", "enum": []string{"wrapper", "hdlc-tcp"}, "default": "wrapper"},
+			"host":           map[string]any{"type": "string", "title": "电表或透明 TCP 网关地址"},
 			"port":           map[string]any{"type": "integer", "default": 4059, "minimum": 1, "maximum": 65535},
 			"client_address": map[string]any{"type": "integer", "default": 16, "minimum": 1, "maximum": 65535},
 			"server_address": map[string]any{"type": "integer", "default": 1, "minimum": 1, "maximum": 65535},
@@ -63,7 +65,7 @@ func Schema() map[string]any {
 }
 
 func parseDLMSConfig(cfg map[string]any) (dlmsConfig, error) {
-	c := dlmsConfig{Port: 4059, ClientAddress: 16, ServerAddress: 1, Authentication: "none", SerialOBIS: "0.0.96.1.0.255", TimeoutMS: 10000}
+	c := dlmsConfig{Transport: "wrapper", Port: 4059, ClientAddress: 16, ServerAddress: 1, Authentication: "none", SerialOBIS: "0.0.96.1.0.255", TimeoutMS: 10000}
 	b, err := json.Marshal(cfg)
 	if err != nil {
 		return c, errors.New("DLMS configuration is not JSON serializable")
@@ -75,14 +77,20 @@ func parseDLMSConfig(cfg map[string]any) (dlmsConfig, error) {
 	if c.Host == "" || len(c.Host) > 253 || strings.ContainsAny(c.Host, "\x00\r\n /\\") {
 		return c, errors.New("host must be a hostname or unbracketed IP address")
 	}
+	if c.Transport != "wrapper" && c.Transport != "hdlc-tcp" {
+		return c, errors.New("unsupported transport")
+	}
+	if c.Transport == "hdlc-tcp" && (c.ClientAddress > 126 || c.ServerAddress > 126) {
+		return c, errors.New("HDLC preview accepts one-octet unicast SAP 1..126")
+	}
 	if c.Port < 1 || c.Port > 65535 || c.ClientAddress < 1 || c.ClientAddress > 65535 || c.ServerAddress < 1 || c.ServerAddress > 65535 {
-		return c, errors.New("port and WRAPPER client/server addresses must be in 1..65535")
+		return c, errors.New("port and client/server addresses must be in 1..65535")
 	}
 	if c.TimeoutMS < 100 || c.TimeoutMS > 120000 {
 		return c, errors.New("timeout_ms must be in 100..120000")
 	}
 	if c.Authentication != "none" && c.Authentication != "low" {
-		return c, errors.New("only none/low authentication over TCP WRAPPER is supported")
+		return c, errors.New("only none/low authentication is supported")
 	}
 	if c.Authentication == "low" && !envKey.MatchString(c.PasswordEnv) {
 		return c, errors.New("low authentication requires password_env naming a DLMS_*_PASSWORD variable")
@@ -133,7 +141,7 @@ func Discover(ctx context.Context, cfg map[string]any) ([]Device, error) {
 	if err != nil {
 		return nil, err
 	}
-	return []Device{{ID: id, Name: name, Description: "DLMS/COSEM LN TCP WRAPPER; Data/Register OBIS read-only"}}, nil
+	return []Device{{ID: id, Name: name, Description: "DLMS/COSEM LN " + c.Transport + "; Data/Register OBIS read-only"}}, nil
 }
 
 func Collect(ctx context.Context, cfg map[string]any) (map[string]map[string]any, error) {

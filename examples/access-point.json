@@ -8,6 +8,11 @@
   "serial_obis": "0.0.96.1.0.255",
   "timeout_ms": 10000,
   "points": [
-    {"key": "import_energy_wh", "obis": "1.0.1.8.0.255", "class_id": 3}
-  ]
+    {
+      "key": "import_energy_wh",
+      "obis": "1.0.1.8.0.255",
+      "class_id": 3
+    }
+  ],
+  "transport": "wrapper"
 }

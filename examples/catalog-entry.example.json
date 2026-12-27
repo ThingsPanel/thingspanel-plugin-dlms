@@ -1,6 +1,6 @@
 {
   "id": "dlms",
-  "version": "1.0.0-native-candidate",
+  "version": "1.0.1-native-hdlc-candidate",
   "kind": "service",
   "description": "LOCAL ONLY: native Go DLMS read-only candidate; no image published",
   "image_id": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
@@ -24,7 +24,7 @@
     "service_plugin": {
       "name": "dlms",
       "service_type": 2,
-      "description": "DLMS/COSEM LN TCP WRAPPER read-only connector in native Go",
+      "description": "DLMS/COSEM LN TCP WRAPPER / limited HDLC-over-TCP read-only in native Go",
       "config": {
         "sub_topic_prefix": "plugin/dlms/",
         "http_address": "{alias}:{http_port}"

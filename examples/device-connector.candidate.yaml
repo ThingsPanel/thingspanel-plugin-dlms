@@ -5,7 +5,7 @@ metadata:
   name: dlms
   displayName: "DLMS/COSEM"
   connectorKey: dlms
-  version: "1.0.0-native-candidate"
+  version: "1.0.1-native-hdlc-candidate"
 spec:
   image: local/dlms-native:candidate
   httpPort: 9001

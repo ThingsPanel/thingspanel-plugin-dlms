@@ -37,6 +37,7 @@ type readSession struct {
 	received       int
 	blocks         bool
 	sendMax        int
+	hdlc           *hdlcSession
 }
 
 func readMeter(parent context.Context, cfg dlmsConfig, collect bool) (result meterResult, err error) {
@@ -63,6 +64,13 @@ func readMeter(parent context.Context, cfg dlmsConfig, collect bool) (result met
 		}
 	}
 	s := readSession{conn: conn, client: uint16(cfg.ClientAddress), server: uint16(cfg.ServerAddress), sendMax: 65535}
+	if cfg.Transport == "hdlc-tcp" {
+		s.hdlc = &hdlcSession{conn: conn, client: byte(cfg.ClientAddress), server: byte(cfg.ServerAddress), maxTX: 128, maxRX: 128}
+		if e := s.hdlc.open(); e != nil {
+			return result, errors.New("HDLC link setup failed")
+		}
+		defer s.hdlc.close()
+	}
 	settings := wire.Settings{Authentication: wire.AuthenticationNone, MaxPduRecvSize: 65535, MaxPduSendSize: 65535, ConformanceBlock: wire.ConformanceBlockGet | wire.ConformanceBlockBlockTransferWithGetOrRead}
 	if cfg.Authentication == "low" {
 		settings.Authentication = wire.AuthenticationLow
@@ -150,7 +158,7 @@ func callError(ctx context.Context, err error) error {
 		return context.DeadlineExceeded
 	}
 	// Do not disclose peer-controlled strings, credentials or full request bytes.
-	return errors.New("DLMS transport or WRAPPER exchange failed")
+	return errors.New("DLMS transport or WRAPPER/HDLC exchange failed")
 }
 
 func (s *readSession) exchange(apdu []byte) ([]byte, error) {
@@ -159,6 +167,17 @@ func (s *readSession) exchange(apdu []byte) ([]byte, error) {
 	}
 	if apdu[0] != 0x60 && apdu[0] != 0xc0 && apdu[0] != 0x62 {
 		return nil, errors.New("DLMS command is outside read-only scope")
+	}
+	if s.hdlc != nil {
+		response, e := s.hdlc.exchange(apdu)
+		if e != nil {
+			return nil, e
+		}
+		if len(response) > responseLimit-s.received {
+			return nil, errors.New("DLMS cumulative response limit")
+		}
+		s.received += len(response)
+		return response, nil
 	}
 	frame := make([]byte, 8+len(apdu))
 	binary.BigEndian.PutUint16(frame, 1)
